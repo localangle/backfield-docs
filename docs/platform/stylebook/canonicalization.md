@@ -67,10 +67,14 @@ projects contribute.
 
 Canonicalization handles incoming article entities. **Stylebook Review** checks
 records already in the catalog. It can flag duplicates, questionable links,
-and location geography concerns. Editors can merge records, keep them
-separate, delete an empty record, or dismiss the issue.
+and location geography concerns. Duplicate people checks can pair nickname and
+spelling variants when another signal supports the match. Location name
+mismatch checks treat catalog aliases and common spelling slips alongside the
+display name. Editors can merge records, keep them separate, delete an empty
+record, or dismiss the issue.
 
-Merging moves the linked article records from the duplicate into the record
-you choose to keep, then deletes the duplicate. Review both records before
-confirming; Stylebook does not provide an undo action. The **Recent** view can
-show that the merge occurred, but it cannot restore the deleted record.
+Merging moves the duplicate's linked article records, aliases, metadata,
+connections, and other shared details into the record you choose to keep, then
+deletes the duplicate. Review both records before confirming; Stylebook does
+not provide an undo action. The **Recent** view can show that the merge
+occurred, but it cannot restore the deleted record.
