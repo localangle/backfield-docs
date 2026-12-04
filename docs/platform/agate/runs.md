@@ -87,6 +87,10 @@ because cloud storage credentials are wrong or a bucket is unreachable — the r
 is marked **failed** and shows the preparation error instead of staying
 **running** indefinitely.
 
+If an **S3 Input** run points at a folder that has no JSON files, Agate refuses
+to start the run and explains that there is nothing to process. Add files to the
+folder or choose a different prefix, then try again.
+
 ![Run summary showing item counts, estimated AI usage cost, and processed item status](images/runsum.png)
 
 ## What the run records

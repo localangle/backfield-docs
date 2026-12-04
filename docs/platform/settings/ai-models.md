@@ -15,8 +15,10 @@ Organization administrators can add presets or define custom model
 configurations. Presets are generated from the LiteLLM model catalog so current
 flagship provider models appear without waiting for a product release. Preset
 lists emphasize recent generative models (for example GPT-5 and newer OpenAI
-offerings) and omit retired catalog entries such as GPT-4 presets. A catalog
-entry records:
+offerings) and omit retired catalog entries such as GPT-4 presets. For Anthropic
+Claude models that reject fixed temperature settings, flow runs and **Test
+connection** omit temperature automatically so extraction steps and connection
+checks succeed. A catalog entry records:
 
 - a readable name shown to flow builders;
 - the provider model identifier;

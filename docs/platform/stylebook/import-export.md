@@ -38,8 +38,8 @@ will be deduplicated.
 ## Stylebook copies
 
 Organization administrators can export a Stylebook package and import it as a
-new Stylebook. The current package includes canonical people and locations,
-which receive new internal identifiers in the new Stylebook.
+new Stylebook. The current package includes canonical people, organizations, and
+locations, which receive new internal identifiers in the new Stylebook.
 
 It is not a complete backup or clone. The current workflow does **not** include:
 
